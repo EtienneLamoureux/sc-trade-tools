@@ -1,4 +1,8 @@
 # SC Trade Tools
+## 11.5.1
+### Bugs
+- Fix an issue where "profit type" and "starting location" form controls are appearing in unexpected places
+
 ## 11.5.0
 ### Features
 - Add /blueprints page
